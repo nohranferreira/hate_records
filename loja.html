@@ -3,7 +3,23 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Hate Records - Loja</title>
+		<title>Loja | Hate Records</title>
+		<meta name="description" content="Loja da Hate Records." />
+		<meta name="robots" content="noindex, follow" />
+		<meta name="theme-color" content="#111111" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="pt_BR" />
+		<meta property="og:site_name" content="Hate Records" />
+		<meta property="og:title" content="Loja | Hate Records" />
+		<meta property="og:description" content="Loja da Hate Records." />
+		<meta property="og:url" content="https://hate-records.vercel.app/loja.html" />
+		<meta property="og:image" content="https://hate-records.vercel.app/og-image.jpg" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Logotipo da Hate Records em fundo preto" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="stylesheet" href="/styles/header.css" />
 		<link rel="stylesheet" href="/styles/reset.css" />
 		<link rel="stylesheet" href="/styles/footer.css" />
@@ -14,19 +30,12 @@
 			href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<link
-			rel="stylesheet"
-			href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
-		/>
-		<link
-			rel="stylesheet"
-			href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
-		/>
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.css" integrity="sha384-WDy11dc+3v52BOTt9WHuWenX6bjqGVBwYrU4XtgPIrneMtg1bXhpmWEZECSNrasO" crossorigin="anonymous" />
 	</head>
 	<body>
 		<video
 			class="video-background"
-			src="/img/video_2.mp4"
+			src="/img/otimizadas/video_2.mp4" poster="/img/otimizadas/video_2_poster.webp" playsinline aria-hidden="true"
 			autoplay
 			loop
 			muted
@@ -35,7 +44,10 @@
 			<div class="cabecalho">
 				<div class="cabecalho__logo">
 					<a href="/index.html">
-						<img src="img/logo_hate.png" width="80px" height="80px" />
+						<picture>
+						  <source type="image/avif" srcset="img/otimizadas/logo_hate-160.avif 160w, img/otimizadas/logo_hate-320.avif 320w" sizes="80px" />
+						  <img src="img/otimizadas/logo_hate-320.webp" srcset="img/otimizadas/logo_hate-160.webp 160w, img/otimizadas/logo_hate-320.webp 320w" sizes="80px" alt="Hate Records" width="80px" height="80px" />
+						</picture>
 					</a>
 				</div>
 				<button class="menu-hamburguer">
@@ -76,22 +88,40 @@
 						<div class="swiper-wrapper">
 							<!-- Slides -->
 							<div class="swiper-slide">
-								<img src="/img/capa_coletanea.png" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/capa_coletanea-520.avif 520w, /img/otimizadas/capa_coletanea-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/capa_coletanea-1000.webp" srcset="/img/otimizadas/capa_coletanea-520.webp 520w, /img/otimizadas/capa_coletanea-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da coletânea Hate Records, volume 1" width="500" height="500" fetchpriority="high" />
+								</picture>
 							</div>
 							<div class="swiper-slide">
-								<img src="/img/flyer_mantra_musical.png" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/flyer_mantra_musical-520.avif 520w, /img/otimizadas/flyer_mantra_musical-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/flyer_mantra_musical-1000.webp" srcset="/img/otimizadas/flyer_mantra_musical-520.webp 520w, /img/otimizadas/flyer_mantra_musical-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Cartaz do evento Mantra Musical, com sorteio de tatuagem e brindes" width="500" height="500" />
+								</picture>
 							</div>
 							<div class="swiper-slide">
-								<img src="/img/flyer_tambaqui_rock_fest.jpeg" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/flyer_tambaqui_rock_fest-520.avif 520w, /img/otimizadas/flyer_tambaqui_rock_fest-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/flyer_tambaqui_rock_fest-1000.webp" srcset="/img/otimizadas/flyer_tambaqui_rock_fest-520.webp 520w, /img/otimizadas/flyer_tambaqui_rock_fest-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Cartaz da final do concurso de bandas Tambaqui Rock Fest" width="500" height="500" />
+								</picture>
 							</div>
 							<div class="swiper-slide">
-								<img src="/img/capa_playlist_indie.jpg" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/capa_playlist_indie-520.avif 520w, /img/otimizadas/capa_playlist_indie-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/capa_playlist_indie-1000.webp" srcset="/img/otimizadas/capa_playlist_indie-520.webp 520w, /img/otimizadas/capa_playlist_indie-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da playlist 100% Pop Indie Rock da Hate Records" width="500" height="500" />
+								</picture>
 							</div>
 							<div class="swiper-slide">
-								<img src="/img/capa_playlist_punkhc.jpg" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/capa_playlist_punkhc-520.avif 520w, /img/otimizadas/capa_playlist_punkhc-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/capa_playlist_punkhc-1000.webp" srcset="/img/otimizadas/capa_playlist_punkhc-520.webp 520w, /img/otimizadas/capa_playlist_punkhc-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da playlist 100% Punk Hardcore da Hate Records" width="500" height="500" />
+								</picture>
 							</div>
 							<div class="swiper-slide">
-								<img src="/img/banner_hls_quadrado.jpg" alt="" />
+								<picture>
+								  <source type="image/avif" srcset="/img/otimizadas/banner_hls_quadrado-520.avif 520w, /img/otimizadas/banner_hls_quadrado-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
+								  <img src="/img/otimizadas/banner_hls_quadrado-1000.webp" srcset="/img/otimizadas/banner_hls_quadrado-520.webp 520w, /img/otimizadas/banner_hls_quadrado-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Banner da primeira temporada da Hate Live Sessions" width="500" height="500" />
+								</picture>
 							</div>
 
 							...
@@ -114,7 +144,6 @@
 				</div>
 				<div class="bandas__destaque-topo">
 					<iframe
-						style="border-radius: 12px"
 						src="https://open.spotify.com/embed/track/2dXS6VU4MZx4gyZ4x0NphN?utm_source=generator"
 						width="80%"
 						height="352"
@@ -122,14 +151,14 @@
 						allowfullscreen=""
 						allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
 						loading="lazy"
-					></iframe>
+					
+ title="Player do Spotify, lançamento 1"></iframe>
 				</div>
 			</section>
 			<section class="bandas__destaque">
 				<div class="bandas__destaque-body">
 					<div>
 						<iframe
-							style="border-radius: 12px"
 							src="https://open.spotify.com/embed/track/0TC5HCghoLKQ7Sye1Hkuaz?utm_source=generator"
 							width="100%"
 							height="352"
@@ -137,11 +166,11 @@
 							allowfullscreen=""
 							allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
 							loading="lazy"
-						></iframe>
+						
+ title="Player do Spotify, lançamento 2"></iframe>
 					</div>
 					<div>
 						<iframe
-							style="border-radius: 12px"
 							src="https://open.spotify.com/embed/track/76QWubRGSCCWEVyQ6TBoyb?utm_source=generator"
 							width="100%"
 							height="352"
@@ -149,7 +178,8 @@
 							allowfullscreen=""
 							allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
 							loading="lazy"
-						></iframe>
+						
+ title="Player do Spotify, lançamento 3"></iframe>
 					</div>
 				</div>
 			</section>
@@ -161,7 +191,7 @@
 						<a
 							class="rodape__menu-lista-link"
 							href="https://www.instagram.com/haterecords/"
-							target="_blank"
+							target="_blank" rel="noopener noreferrer"
 							><i class="fi fi-brands-instagram"></i
 						></a>
 					</li>
@@ -169,7 +199,7 @@
 						<a
 							class="rodape__menu-lista-link"
 							href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166"
-							target="_blank"
+							target="_blank" rel="noopener noreferrer"
 							><i class="fi fi-brands-spotify"></i
 						></a>
 					</li>
@@ -177,7 +207,7 @@
 						<a
 							class="rodape__menu-lista-link"
 							href="https://www.youtube.com/@HateRecords"
-							target="_blank"
+							target="_blank" rel="noopener noreferrer"
 							><i class="fi fi-brands-youtube"></i
 						></a>
 					</li>
@@ -185,7 +215,7 @@
 				<p>todos os direitos reservados - Hate Records 2023</p>
 			</div>
 		</footer>
-		<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.js" integrity="sha384-UpSTlZpLDzenAXs6CRRa5gU7uk1xaEJy+7uIz+c0niFDR3yuAlqzV7w0SgZhmEX3" crossorigin="anonymous"></script>
 		<script src="/scripts/loopVideo.js"></script>
 		<script src="/scripts/menuHaburguer.js"></script>
 	</body>

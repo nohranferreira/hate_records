@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hate-records.vercel.app/sitemap.xml
