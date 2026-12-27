@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fixture dos embeds</title>
+    <link rel="stylesheet" href="/styles/fonts.css" />
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/components.css" />
+    <script src="/scripts/embeds.js" defer></script>
+  </head>
+  <body class="fundo-pontos">
+    <main>
+      <div class="embed" data-embed="spotify" id="e-spotify" data-src="https://open.spotify.com/embed/track/2dXS6VU4MZx4gyZ4x0NphN?utm_source=generator" data-titulo="Player do Spotify, faixa de teste">
+        <button class="embed__botao" type="button"><span class="icone icone--spotify" aria-hidden="true"></span><span>Ouvir no Spotify</span></button>
+      </div>
+      <div class="embed" data-embed="youtube" id="e-youtube" data-src="https://www.youtube-nocookie.com/embed/Yvfs576DnMc" data-titulo="Vídeo do YouTube, sessão de teste">
+        <button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button>
+      </div>
+      <div class="embed" data-embed="spotify" id="e-ruim" data-src="https://malicioso.example/embed/x" data-titulo="Endereço não permitido">
+        <button class="embed__botao" type="button"><span>Endereço não permitido</span></button>
+      </div>
+      <div class="embed" data-embed="spotify" id="e-http" data-src="http://open.spotify.com/embed/track/abc" data-titulo="Sem https">
+        <button class="embed__botao" type="button"><span>Sem https</span></button>
+      </div>
+    </main>
+  </body>
+</html>

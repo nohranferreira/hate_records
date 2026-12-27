@@ -88,3 +88,6 @@
 .ab__seek { width: 100%; accent-color: var(--cor-destaque); }
 .ab__tempo { color: #9a9a9a; font-family: var(--fonte-titulo); font-size: 0.8rem; letter-spacing: 0.15em; text-align: right; }
 .ab__erro { margin: 0; color: var(--cor-texto-suave); }
+
+.ouvir { display: grid; gap: var(--espaco-3); margin-bottom: var(--espaco-4); }
+@media (min-width: 900px) { .ouvir { grid-template-columns: repeat(3, 1fr); } }
