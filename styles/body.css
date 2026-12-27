@@ -381,3 +381,130 @@ textarea[aria-invalid="true"] {
     padding: 8px 3rem;
   }
 }
+
+/* ---- Aviso de Privacidade ---- */
+.texto-legal {
+  box-sizing: border-box;
+  width: min(900px, 92vw);
+  margin: 120px auto 40px;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 1px solid #ff0000;
+  border-radius: 20px;
+  color: #fff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.texto-legal h1,
+.texto-legal h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+}
+
+.texto-legal h1 {
+  font-size: 40px;
+  margin-bottom: 4px;
+}
+
+.texto-legal h2 {
+  font-size: 24px;
+  margin: 28px 0 8px;
+}
+
+.texto-legal p,
+.texto-legal ul,
+.texto-legal ol {
+  margin-bottom: 12px;
+}
+
+.texto-legal ul,
+.texto-legal ol {
+  padding-left: 24px;
+}
+
+.texto-legal li {
+  margin-bottom: 6px;
+}
+
+.texto-legal a {
+  color: #ff6b6b;
+  text-decoration: underline;
+}
+
+.texto-legal a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.texto-legal__versao {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.tabela-legal {
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+
+.tabela-legal table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabela-legal th,
+.tabela-legal td {
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tabela-legal thead th {
+  background-color: rgba(255, 0, 0, 0.25);
+}
+
+.tabela-legal tbody th {
+  font-weight: 600;
+}
+
+mark.pendente {
+  background-color: #ffd54a;
+  color: #000;
+  padding: 0 4px;
+}
+
+.rodape__aviso {
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  text-decoration: underline;
+}
+
+.rodape__aviso:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Texto longo: alinhado à esquerda e com marcadores nas listas (o estilo global centraliza e remove). */
+.texto-legal {
+  text-align: left;
+}
+
+.texto-legal h1 {
+  text-align: center;
+}
+
+.texto-legal ul {
+  list-style: disc;
+}
+
+.texto-legal ol {
+  list-style: decimal;
+}
+
+.texto-legal__versao {
+  text-align: center;
+}
