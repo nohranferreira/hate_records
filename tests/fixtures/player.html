@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fixture do player</title>
+    <link rel="stylesheet" href="/styles/fonts.css" />
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/components.css" />
+    <link rel="stylesheet" href="/styles/home.css" />
+    <script src="/scripts/ab-player.js" defer></script>
+  </head>
+  <body class="fundo-pontos">
+    <main>
+      <section
+        class="ab"
+        data-ab
+        data-original="/__fixtures__/audio/original.wav"
+        data-mixado="/__fixtures__/audio/mixado.wav"
+        data-titulo="Banda de teste — Música de teste"
+        aria-label="Compare a faixa original com a mixada"
+      >
+        <div class="ab__rack">
+          <div class="ab__topo"><span>Ouça a diferença</span><span data-ab-titulo>Banda de teste — Música de teste</span></div>
+          <button type="button" class="ab__play" data-ab-play>Tocar</button>
+          <div class="ab__modos" role="group" aria-label="Versão da faixa">
+            <button type="button" data-ab-modo="original" aria-pressed="true">Original</button>
+            <button type="button" data-ab-modo="mixado" aria-pressed="false">Mixado + master</button>
+          </div>
+          <div class="ab__onda" aria-hidden="true"></div>
+          <label class="visualmente-oculto" for="ab-seek">Posição da faixa</label>
+          <input id="ab-seek" class="ab__seek" type="range" min="0" max="1000" step="1" value="0" data-ab-seek />
+          <output class="ab__tempo" data-ab-tempo>0:00 / 0:00</output>
+        </div>
+        <p class="ab__erro" data-ab-erro hidden>Não foi possível carregar o áudio agora.</p>
+      </section>
+    </main>
+  </body>
+</html>
