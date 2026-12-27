@@ -32,6 +32,16 @@ async function run({ server, browser, lib, assert }) {
   assert.ok(issues.length === 0, 'sem erros de console/CSP/rede' + (issues.length ? ' — ' + issues.slice(0, 2).join(' ; ') : ''));
   await context.close();
 
+  // âncoras do menu: a seção não pode ficar escondida atrás do topo fixo
+  for (const [vp, opts] of [['desktop', {}], ['mobile', { viewport: lib.VIEWPORTS.mobile, isMobile: true }]]) {
+    for (const id of ['servicos', 'trabalhos']) {
+      const a = await lib.openPage(browser, `${url}#${id}`, { ...opts, settle: 700 });
+      const pos = await a.page.evaluate((alvo) => ({ secao: document.getElementById(alvo).getBoundingClientRect().top, topo: document.querySelector('.topo').getBoundingClientRect().bottom }), id);
+      assert.ok(pos.secao >= pos.topo - 1, `âncora #${id} (${vp}): o início da seção aparece abaixo do topo fixo (seção em ${Math.round(pos.secao)}px, topo termina em ${Math.round(pos.topo)}px)`);
+      await a.context.close();
+    }
+  }
+
   // 360 px: o título gigante cabe, nada estoura
   const tiny = await lib.openPage(browser, url, { viewport: lib.VIEWPORTS.tiny, isMobile: true, settle: 900 });
   const geo = await tiny.page.evaluate(() => {

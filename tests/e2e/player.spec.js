@@ -46,6 +46,34 @@ async function run({ server, browser, lib, assert }) {
     await context.close();
   }
 
+  // ---- clique duplo no primeiro "Tocar": cada faixa inicia uma vez e tudo é parado ao pausar
+  {
+    const ctx = await browser.newContext(); const page = await ctx.newPage();
+    await page.addInitScript(() => {
+      window.__fontes = { inicios: 0, paradas: 0 };
+      // simula o contexto de áudio "suspended" até o resume() terminar (Safari e políticas rígidas de autoplay)
+      window.__suspenso = true;
+      const estado = Object.getOwnPropertyDescriptor(BaseAudioContext.prototype, 'state').get;
+      Object.defineProperty(BaseAudioContext.prototype, 'state', { get() { return window.__suspenso ? 'suspended' : estado.call(this); } });
+      const resume = AudioContext.prototype.resume;
+      AudioContext.prototype.resume = function () { return new Promise((ok) => setTimeout(() => { window.__suspenso = false; ok(resume.call(this)); }, 120)); };
+      const orig = AudioBufferSourceNode.prototype;
+      const start = orig.start, stop = orig.stop;
+      orig.start = function (...a) { window.__fontes.inicios++; return start.apply(this, a); };
+      orig.stop = function (...a) { window.__fontes.paradas++; return stop.apply(this, a); };
+    });
+    await page.goto(url);
+    await page.click('[data-ab-play]', { clickCount: 2, delay: 5 });
+    await page.waitForFunction(() => window.HateAB.get(document.querySelector('[data-ab]')).playing === true, null, { timeout: 8000 });
+    await page.waitForTimeout(600);
+    assert.equal(await page.evaluate(() => window.__fontes.inicios), 2, 'clique duplo: só 2 fontes iniciadas (uma por faixa), não 4');
+    await page.click('[data-ab-play]');
+    await page.waitForTimeout(300);
+    const f = await page.evaluate(() => window.__fontes);
+    assert.equal(f.paradas, f.inicios, `ao pausar, toda fonte iniciada foi parada (${f.inicios} iniciadas, ${f.paradas} paradas)`);
+    await ctx.close();
+  }
+
   // ---- teclado
   {
     const { page, context } = await lib.openPage(browser, url);

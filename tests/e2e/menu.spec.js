@@ -66,6 +66,19 @@ async function run({ server, browser, lib, assert }) {
     await context.close();
   }
 
+  // pular para o conteúdo: primeiro item do Tab, escondido até receber foco, leva o foco ao <main>
+  for (const nome of lib.PAGES) {
+    const { page, context } = await lib.openPage(browser, `${server.url}/${nome}.html`);
+    const fora = await page.evaluate(() => { const l = document.querySelector('a.pular'); if (!l) return null; const r = l.getBoundingClientRect(); return r.right < 0 || r.bottom < 0 || r.left > innerWidth; });
+    assert.equal(fora, true, `${nome}: link "Pular para o conteúdo" existe e fica fora da tela até receber foco`);
+    await page.keyboard.press('Tab');
+    const foco = await page.evaluate(() => { const e = document.activeElement; const r = e.getBoundingClientRect(); return { pular: e.classList.contains('pular'), dentro: r.left >= 0 && r.top >= 0 && r.right <= innerWidth }; });
+    assert.ok(foco.pular && foco.dentro, `${nome}: o primeiro Tab foca o link e ele aparece na tela`);
+    await page.keyboard.press('Enter');
+    assert.equal(await page.evaluate(() => document.activeElement && document.activeElement.id), 'conteudo', `${nome}: Enter leva o foco ao <main id="conteudo">`);
+    await context.close();
+  }
+
   // todas as páginas: link da própria página marcado, rodapé com 3 redes nomeadas
   for (const nome of lib.PAGES) {
     const { page, context } = await lib.openPage(browser, `${server.url}/${nome}.html`);

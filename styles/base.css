@@ -37,3 +37,6 @@ button { font: inherit; color: inherit; }
 }
 
 [hidden] { display: none !important; }
+
+/* O topo é fixo: âncoras (#servicos, #trabalhos) não podem ficar escondidas atrás dele. */
+html { scroll-padding-top: 5rem; }

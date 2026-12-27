@@ -37,6 +37,7 @@
 		let inicio = 0; // currentTime do contexto correspondente ao ponto 0 da faixa
 		let parado = 0; // posição (s) enquanto pausado
 		let quadro = 0;
+		let iniciando = false; // evita dois play() em paralelo (o segundo clique chega antes do primeiro terminar)
 
 		function falhar(motivo) {
 			if (falhou) return;
@@ -122,14 +123,20 @@
 		}
 
 		async function play() {
-			try { await carregar(); } catch (e) { return; }
-			if (falhou || tocando) return;
-			if (ctx.state === 'suspended') await ctx.resume();
-			if (parado >= duracao - 0.05) parado = 0;
-			iniciarFontes(parado);
-			tocando = true;
-			quadro = requestAnimationFrame(passo);
-			atualizarTela();
+			if (iniciando || tocando) return;
+			iniciando = true;
+			try {
+				try { await carregar(); } catch (e) { return; }
+				if (falhou) return;
+				if (ctx.state === 'suspended') await ctx.resume();
+				if (parado >= duracao - 0.05) parado = 0;
+				iniciarFontes(parado);
+				tocando = true;
+				quadro = requestAnimationFrame(passo);
+				atualizarTela();
+			} finally {
+				iniciando = false;
+			}
 		}
 
 		function pause() {
