@@ -290,3 +290,7 @@ textarea {
     height: 6rem;
   }
 }
+
+iframe[src^="https://open.spotify.com/"] {
+	border-radius: 12px;
+}
