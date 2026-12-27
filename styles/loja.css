@@ -1,0 +1,20 @@
+/* Vitrine da loja: moldura escura, fotos de produto em placas claras. */
+.pagina--larga { max-width: var(--largura-max); }
+.loja__info { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--espaco-2) var(--espaco-4); margin: 0 0 var(--espaco-4); padding: 0; list-style: none; color: var(--cor-texto-suave); font-size: 0.9rem; text-align: center; }
+.loja__filtros { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--espaco-2); margin-bottom: var(--espaco-4); }
+.loja__filtros button { min-height: 44px; padding: 0.4rem 1.2rem; background: transparent; border: 1px solid var(--cor-borda); color: var(--cor-texto); font-family: var(--fonte-titulo); letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; }
+.loja__filtros button:hover { border-color: var(--cor-texto); }
+.loja__filtros button[aria-pressed="true"] { background: var(--cor-acao); border-color: var(--cor-acao); }
+
+.grade-produtos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 260px)); justify-content: center; gap: var(--espaco-4); margin: 0; padding: 0; list-style: none; }
+.produto__link { display: flex; flex-direction: column; gap: var(--espaco-2); height: 100%; text-decoration: none; }
+.produto__foto { aspect-ratio: 1; background: #f2f2f2; display: grid; place-items: center; overflow: hidden; }
+.produto__foto img { width: 100%; height: 100%; object-fit: contain; }
+.produto__nome { font-family: var(--fonte-titulo); font-weight: 500; font-size: 1.1rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.produto__preco { color: var(--cor-texto-suave); }
+.produto__comprar { margin-top: auto; padding: 0.6rem 1rem; text-align: center; border: 2px solid var(--cor-texto); font-family: var(--fonte-titulo); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.produto__link:hover .produto__comprar { background: var(--cor-texto); color: var(--cor-fundo); }
+
+.loja__vazia { text-align: center; color: var(--cor-texto-suave); }
+.loja__vazia--destaque { padding: var(--espaco-6) var(--espaco-4); border: 1px dashed var(--cor-borda); background: var(--cor-superficie); }
+.loja__vazia--destaque h2 { margin-top: 0; color: var(--cor-texto); }

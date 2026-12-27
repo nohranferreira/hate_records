@@ -1,0 +1,29 @@
+[
+  {
+    "id": "camiseta-hate-preta",
+    "nome": "Camiseta Hate Preta",
+    "categoria": "camisetas",
+    "imagem": "/img/otimizadas/capa_coletanea-520.webp",
+    "alt": "Camiseta preta com a logo da Hate Records",
+    "a_partir_de": "R$ 89,90",
+    "url": "https://loja.exemplo.com/camiseta-hate-preta"
+  },
+  {
+    "id": "caneca-hate",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "/img/otimizadas/capa_playlist_punkhc-520.webp",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": "https://loja.exemplo.com/caneca-hate"
+  },
+  {
+    "id": "camiseta-branca",
+    "nome": "Camiseta <b>Hate</b> Branca",
+    "categoria": "camisetas",
+    "imagem": "/img/otimizadas/capa_playlist_indie-520.webp",
+    "alt": "Camiseta branca estampada",
+    "a_partir_de": "R$ 79,90",
+    "url": "https://loja.exemplo.com/camiseta-branca"
+  }
+]

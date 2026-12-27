@@ -35,6 +35,7 @@ async function openPage(browser, url, opts = {}) {
     try { const u = new URL(r.url()); if (u.host && u.host !== base && /^https?:$/.test(u.protocol)) externalHosts.add(u.host); } catch { /* data:, blob: */ }
   });
 
+  if (opts.beforeGoto) await opts.beforeGoto({ page, context });
   const response = await page.goto(url, { waitUntil: 'load' });
   await page.waitForTimeout(opts.settle ?? 600);
   return { page, context, issues, externalHosts, status: response && response.status() };

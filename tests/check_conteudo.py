@@ -2,10 +2,14 @@
 
 Sempre confere: topo e rodapé idênticos em todas as páginas, link de orçamento (WhatsApp) único e com a
 mensagem combinada. Com --release, falha também se restar qualquer marcação PREENCHER (conteúdo pendente)."""
+import json
 import pathlib
 import re
 import sys
 import urllib.parse
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from catalogo import validar  # noqa: E402
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PAGINAS = ["index", "quemsomos", "formularioInscricao", "loja"]
@@ -56,7 +60,14 @@ for link in links:
     if texto != MENSAGEM:
         erros.append(f"mensagem do WhatsApp diferente da combinada: {texto!r}")
 
-# 3) pendências (só em --release)
+# 3) catálogo da loja
+try:
+    catalogo = json.loads((RAIZ / "data" / "produtos.json").read_text(encoding="utf-8"))
+    erros.extend("data/produtos.json: " + p for p in validar(catalogo))
+except (OSError, ValueError) as e:
+    erros.append(f"data/produtos.json ilegível: {e}")
+
+# 4) pendências (só em --release)
 if "--release" in sys.argv:
     arquivos = list(RAIZ.glob("*.html")) + list((RAIZ / "data").glob("*.json"))
     for arq in arquivos:
