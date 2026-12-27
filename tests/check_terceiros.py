@@ -7,7 +7,7 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 # Carregados pelo navegador (precisam estar no aviso): Spotify e YouTube (players).
 CARREGADOS = {"open.spotify.com", "www.youtube-nocookie.com"}
 # Apenas links que a pessoa clica (não carregam nada sozinhos) ou identificadores de esquema.
-APENAS_LINKS = {"www.instagram.com", "www.youtube.com", "www.gov.br", "schema.org", "hate-records.vercel.app", "www.sitemaps.org"}
+APENAS_LINKS = {"www.instagram.com", "www.youtube.com", "www.gov.br", "schema.org", "hate-records.vercel.app", "www.sitemaps.org", "wa.me"}
 PERMITIDOS = CARREGADOS | APENAS_LINKS
 
 erros = []
