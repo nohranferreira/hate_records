@@ -1,0 +1,63 @@
+/* Página inicial: entrada, serviços, passos, trabalhos, sessions e fechamento. */
+
+.bloco { padding: var(--espaco-6) var(--espaco-4); border-top: 1px solid var(--cor-borda); }
+.bloco__miolo { max-width: var(--largura-max); margin: 0 auto; }
+.bloco__sobretitulo { margin: 0 0 var(--espaco-2); color: var(--cor-acao); font-family: var(--fonte-titulo); letter-spacing: 0.25em; text-transform: uppercase; font-size: 0.8rem; }
+.bloco h2 { font-size: clamp(1.9rem, 6vw, 3rem); }
+.gotico { font-family: var(--fonte-gotica); font-weight: 700; }
+.texto-suave { color: var(--cor-texto-suave); }
+
+/* ---- 1. entrada ---- */
+.entrada { padding: var(--espaco-5) var(--espaco-4) var(--espaco-6); }
+.entrada__miolo { max-width: var(--largura-max); margin: 0 auto; display: grid; gap: var(--espaco-5); align-items: center; }
+.entrada__titulo { margin: 0; font-size: clamp(3rem, 14vw, 7.25rem); line-height: 0.86; font-weight: 700; }
+.titulo-contorno { display: block; color: transparent; -webkit-text-stroke: 2px var(--cor-texto); }
+.titulo-cheio { display: block; color: var(--cor-acao); margin-left: 0.5em; white-space: nowrap; }
+.entrada__frase { margin: var(--espaco-3) 0 var(--espaco-2); font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.1; }
+.entrada__apoio { max-width: 34rem; color: var(--cor-texto-suave); }
+.entrada__acoes { display: flex; flex-wrap: wrap; gap: var(--espaco-3); }
+
+.colagem { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--espaco-3); margin: 0; padding: 0; list-style: none; }
+.colagem li { width: min(42%, 220px); transform: rotate(var(--giro, 0deg)); }
+.colagem li:nth-child(1) { --giro: -4deg; }
+.colagem li:nth-child(2) { --giro: 3deg; }
+.colagem li:nth-child(3) { --giro: -2deg; }
+.colagem li:nth-child(4) { --giro: 5deg; }
+.colagem img, .vitrine img { width: 100%; aspect-ratio: 1; object-fit: cover; border: 3px solid var(--cor-fundo); box-shadow: 0 8px 18px rgba(0, 0, 0, 0.6); }
+
+/* ---- 2. serviços ---- */
+.servicos { display: grid; gap: var(--espaco-3); margin-top: var(--espaco-4); }
+.servico { position: relative; padding: var(--espaco-4); border: 1px solid var(--cor-borda); background: var(--cor-superficie); overflow: hidden; }
+.servico h3 { color: var(--cor-acao); font-size: 1.8rem; }
+.servico p { margin: 0; color: var(--cor-texto-suave); }
+.servico__n { position: absolute; top: 0; right: 1rem; font-family: var(--fonte-titulo); font-weight: 700; font-size: 4.5rem; line-height: 1; color: rgba(255, 255, 255, 0.07); }
+
+/* ---- 3. como funciona ---- */
+.passos { display: grid; gap: var(--espaco-4); margin: var(--espaco-4) 0 0; padding: 0; list-style: none; counter-reset: passo; }
+.passos li { padding-left: var(--espaco-3); border-left: 3px solid var(--cor-acao); counter-increment: passo; }
+.passos li::before { content: counter(passo); display: block; color: var(--cor-acao); font-family: var(--fonte-titulo); font-weight: 700; font-size: 2.5rem; line-height: 1; }
+.passos h3 { margin: 0.25rem 0; font-size: 1.25rem; font-weight: 500; }
+.passos p { margin: 0; color: var(--cor-texto-suave); }
+
+/* ---- 4. trabalhos ---- */
+.vitrine { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--espaco-3); margin: var(--espaco-4) 0; padding: 0; list-style: none; }
+.vitrine li:nth-child(odd) { transform: rotate(-2deg); }
+.vitrine li:nth-child(even) { transform: rotate(2deg); }
+
+/* ---- 5. sessions ---- */
+.sessions { display: grid; gap: var(--espaco-4); align-items: center; }
+.sessions img { width: 100%; max-width: 240px; aspect-ratio: 1; object-fit: cover; }
+
+/* ---- 6. fechamento ---- */
+.orcamento { text-align: center; background: linear-gradient(0deg, rgba(232, 4, 4, 0.14), transparent); }
+.orcamento h2 { font-size: clamp(2.2rem, 9vw, 4.5rem); }
+.orcamento h2 span { color: var(--cor-acao); }
+.orcamento__frase { margin: 0 0 var(--espaco-4); font-size: clamp(1.5rem, 5vw, 2rem); }
+.btn--grande { min-height: 52px; padding: 0.8rem 2.2rem; font-size: 1.1rem; }
+
+@media (min-width: 900px) {
+  .entrada__miolo { grid-template-columns: 1.1fr 1fr; }
+  .servicos { grid-template-columns: 1fr 1fr; }
+  .passos { grid-template-columns: repeat(3, 1fr); }
+  .sessions { grid-template-columns: 240px 1fr; }
+}

@@ -120,3 +120,10 @@
 .rodape__redes a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--cor-texto); }
 .rodape__redes a:hover { color: var(--cor-acao); }
 .rodape__direitos { margin: 0; }
+
+/* ---- fundo com textura de pontos (usado em todas as páginas) ---- */
+.fundo-pontos {
+  background-color: var(--cor-fundo);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1.4px);
+  background-size: 7px 7px;
+}

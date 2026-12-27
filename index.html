@@ -26,11 +26,12 @@
     <link rel="stylesheet" href="/styles/tokens.css" />
     <link rel="stylesheet" href="/styles/base.css" />
     <link rel="stylesheet" href="/styles/components.css" />
-    <link rel="stylesheet" href="./styles/reset.css" />
-    <link rel="stylesheet" href="./styles/body.css" />
+    <script src="/scripts/menu.js"></script>
+  
+    <link rel="stylesheet" href="/styles/home.css" />
     <script src="/scripts/menu.js"></script>
   </head>
-  <body>
+  <body class="fundo-pontos">
     <!-- cabecalho:inicio -->
     <header class="topo">
       <a class="topo__logo" href="/">
@@ -56,130 +57,118 @@
     </header>
     <!-- cabecalho:fim -->
     <main>
-      <section>
-        <div class="carrossel">
-          <div class="swiper">
-            <!-- Additional required wrapper -->
-            <div class="swiper-wrapper">
-              <!-- Slides -->
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/capa_coletanea-520.avif 520w, ./img/otimizadas/capa_coletanea-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/capa_coletanea-1000.webp" srcset="./img/otimizadas/capa_coletanea-520.webp 520w, ./img/otimizadas/capa_coletanea-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da coletânea Hate Records, volume 1" width="500" height="500" fetchpriority="high" />
-                </picture>
-              </div>
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/flyer_mantra_musical-520.avif 520w, ./img/otimizadas/flyer_mantra_musical-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/flyer_mantra_musical-1000.webp" srcset="./img/otimizadas/flyer_mantra_musical-520.webp 520w, ./img/otimizadas/flyer_mantra_musical-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Cartaz do evento Mantra Musical, com sorteio de tatuagem e brindes" width="500" height="500" />
-                </picture>
-              </div>
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/flyer_tambaqui_rock_fest-520.avif 520w, ./img/otimizadas/flyer_tambaqui_rock_fest-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/flyer_tambaqui_rock_fest-1000.webp" srcset="./img/otimizadas/flyer_tambaqui_rock_fest-520.webp 520w, ./img/otimizadas/flyer_tambaqui_rock_fest-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Cartaz da final do concurso de bandas Tambaqui Rock Fest" width="500" height="500" />
-                </picture>
-              </div>
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/capa_playlist_indie-520.avif 520w, ./img/otimizadas/capa_playlist_indie-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/capa_playlist_indie-1000.webp" srcset="./img/otimizadas/capa_playlist_indie-520.webp 520w, ./img/otimizadas/capa_playlist_indie-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da playlist 100% Pop Indie Rock da Hate Records" width="500" height="500" />
-                </picture>
-              </div>
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/capa_playlist_punkhc-520.avif 520w, ./img/otimizadas/capa_playlist_punkhc-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/capa_playlist_punkhc-1000.webp" srcset="./img/otimizadas/capa_playlist_punkhc-520.webp 520w, ./img/otimizadas/capa_playlist_punkhc-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Capa da playlist 100% Punk Hardcore da Hate Records" width="500" height="500" />
-                </picture>
-              </div>
-              <div class="swiper-slide">
-                <picture>
-                  <source type="image/avif" srcset="./img/otimizadas/banner_hls_quadrado-520.avif 520w, ./img/otimizadas/banner_hls_quadrado-1000.avif 1000w" sizes="(max-width: 768px) 260px, 500px" />
-                  <img src="./img/otimizadas/banner_hls_quadrado-1000.webp" srcset="./img/otimizadas/banner_hls_quadrado-520.webp 520w, ./img/otimizadas/banner_hls_quadrado-1000.webp 1000w" sizes="(max-width: 768px) 260px, 500px" alt="Banner da primeira temporada da Hate Live Sessions" width="500" height="500" />
-                </picture>
-              </div>
+      <section id="entrada" class="entrada" aria-labelledby="titulo-entrada">
+        <div class="entrada__miolo">
+          <div>
+            <h1 id="titulo-entrada" class="entrada__titulo"><span class="titulo-contorno">Mix</span> <span class="titulo-cheio">&amp; Master</span></h1>
+            <p class="gotico entrada__frase">para quem toca pesado</p>
+            <p class="entrada__apoio">Metalcore, deathcore, djent, hardcore, punk e indie. Sete anos de experiência em mixagem e masterização. Peça um orçamento e conte sobre a sua banda.</p>
+            <div class="entrada__acoes">
+              <a class="btn btn--acao btn--grande" href="https://wa.me/PREENCHER-WHATSAPP?text=Ol%C3%A1%2C%20Hate%20Records!%20Quero%20um%20or%C3%A7amento%20de%20mixagem%2Fmasteriza%C3%A7%C3%A3o.%0AG%C3%AAnero%3A%0AQuantidade%20de%20faixas%3A%0APrazo%20desejado%3A" target="_blank" rel="noopener noreferrer">Peça um orçamento</a>
+              <a class="btn btn--contorno btn--grande" href="#trabalhos">Ver trabalhos</a>
             </div>
-            <!-- If we need pagination -->
-            <div class="swiper-pagination"></div>
-
-            <!-- If we need navigation buttons -->
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-
-            <!-- If we need scrollbar -->
-            <div class="swiper-scrollbar"></div>
+          </div>
+          <div id="slot-player">
+            <ul class="colagem">
+              <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/capa_coletanea-520.avif 520w, /img/otimizadas/capa_coletanea-1000.avif 1000w" sizes="(max-width: 900px) 42vw, 220px" />
+              <img src="/img/otimizadas/capa_coletanea-520.webp" srcset="/img/otimizadas/capa_coletanea-520.webp 520w, /img/otimizadas/capa_coletanea-1000.webp 1000w" sizes="(max-width: 900px) 42vw, 220px" width="220" height="220" alt="Capa da coletânea Hate Records, volume 1" decoding="async" />
+            </picture></li>
+              <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/flyer_mantra_musical-520.avif 520w, /img/otimizadas/flyer_mantra_musical-1000.avif 1000w" sizes="(max-width: 900px) 42vw, 220px" />
+              <img src="/img/otimizadas/flyer_mantra_musical-520.webp" srcset="/img/otimizadas/flyer_mantra_musical-520.webp 520w, /img/otimizadas/flyer_mantra_musical-1000.webp 1000w" sizes="(max-width: 900px) 42vw, 220px" width="220" height="220" alt="Cartaz do evento Mantra Musical, com sorteio de tatuagem e brindes" decoding="async" />
+            </picture></li>
+              <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/capa_playlist_punkhc-520.avif 520w, /img/otimizadas/capa_playlist_punkhc-1000.avif 1000w" sizes="(max-width: 900px) 42vw, 220px" />
+              <img src="/img/otimizadas/capa_playlist_punkhc-520.webp" srcset="/img/otimizadas/capa_playlist_punkhc-520.webp 520w, /img/otimizadas/capa_playlist_punkhc-1000.webp 1000w" sizes="(max-width: 900px) 42vw, 220px" width="220" height="220" alt="Capa da playlist 100% Punk Hardcore da Hate Records" decoding="async" />
+            </picture></li>
+              <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/banner_hls_quadrado-520.avif 520w, /img/otimizadas/banner_hls_quadrado-1000.avif 1000w" sizes="(max-width: 900px) 42vw, 220px" />
+              <img src="/img/otimizadas/banner_hls_quadrado-520.webp" srcset="/img/otimizadas/banner_hls_quadrado-520.webp 520w, /img/otimizadas/banner_hls_quadrado-1000.webp 1000w" sizes="(max-width: 900px) 42vw, 220px" width="220" height="220" alt="Banner da primeira temporada da Hate Live Sessions" decoding="async" />
+            </picture></li>
+            </ul>
           </div>
         </div>
       </section>
-      <div class="titulo">
-        <h1>Ultimos lançamentos de clientes</h1>
-      </div>
-      <div class="bandas__destaque-container">
-        <section class="bandas__destaque">
-          <div class="bandas__destaque__link-1">
-            <iframe
-              src="https://open.spotify.com/embed/track/2dXS6VU4MZx4gyZ4x0NphN?utm_source=generator"
-              width="100%"
-              height="500"
-              frameborder="0"
-              allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"
-            
- title="Player do Spotify, lançamento 1"></iframe>
+
+      <section id="servicos" class="bloco" aria-labelledby="t-servicos">
+        <div class="bloco__miolo">
+          <!-- PREENCHER: confirmar com o dono os textos de Mixagem e Masterização -->
+          <p class="bloco__sobretitulo">O que fazemos</p>
+          <h2 id="t-servicos">Dois serviços, um som</h2>
+          <div class="servicos">
+            <article class="servico"><span class="servico__n" aria-hidden="true">01</span><h3>Mixagem</h3><p>Equilíbrio, peso e clareza para cada instrumento e voz, do bumbo à guitarra de oito cordas.</p></article>
+            <article class="servico"><span class="servico__n" aria-hidden="true">02</span><h3>Masterização</h3><p>O acabamento final: volume, brilho e consistência entre as faixas, pronto para as plataformas.</p></article>
           </div>
-          <div class="bandas__destaque__link-2">
-            <div>
-              <iframe
-                src="https://open.spotify.com/embed/track/0TC5HCghoLKQ7Sye1Hkuaz?utm_source=generator"
-                width="100%"
-                height="85"
-                frameborder="0"
-                allowfullscreen=""
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy"
-              
- title="Player do Spotify, lançamento 2"></iframe>
-            </div>
-            <div class="bandas__destaque__link-3">
-              <iframe
-                src="https://open.spotify.com/embed/track/76QWubRGSCCWEVyQ6TBoyb?utm_source=generator"
-                width="100%"
-                height="85"
-                frameborder="0"
-                allowfullscreen=""
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy"
-              
- title="Player do Spotify, lançamento 3"></iframe>
-            </div>
-            <div class="bandas__destaque__link-3">
-              <iframe
-                src="https://open.spotify.com/embed/track/2d3lDTnK7QBRywhYF7p7UH?utm_source=generator"
-                width="100%"
-                height="85"
-                frameborder="0"
-                allowfullscreen=""
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy"
-              
- title="Player do Spotify, lançamento 4"></iframe>
-            </div>
-            <div class="bandas__destaque__link-3">
-              <iframe
-                src="https://open.spotify.com/embed/track/4yLaNIw2mWk7V4uLnPYsKi?utm_source=generator"
-                width="100%"
-                height="85"
-                frameborder="0"
-                allowfullscreen=""
-                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                loading="lazy"
-              
- title="Player do Spotify, lançamento 5"></iframe>
-            </div>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="bloco" aria-labelledby="t-como">
+        <div class="bloco__miolo">
+          <!-- PREENCHER: confirmar com o dono os três passos e os prazos -->
+          <p class="bloco__sobretitulo">Como funciona</p>
+          <h2 id="t-como">Do orçamento à entrega</h2>
+          <ol class="passos">
+            <li><h3>Peça o orçamento</h3><p>Conte sobre a banda e a música.</p></li>
+            <li><h3>Envie as faixas</h3><p>Combinamos prazo e detalhes.</p></li>
+            <li><h3>Receba e aprove</h3><p>Você ouve, pede ajustes e fecha.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="trabalhos" class="bloco" aria-labelledby="t-trabalhos">
+        <div class="bloco__miolo">
+          <p class="bloco__sobretitulo">Trabalhos</p>
+          <h2 id="t-trabalhos">Quem já passou por aqui</h2>
+          <ul class="vitrine">
+            <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/capa_coletanea-520.avif 520w, /img/otimizadas/capa_coletanea-1000.avif 1000w" sizes="(max-width: 900px) 45vw, 220px" />
+              <img src="/img/otimizadas/capa_coletanea-520.webp" srcset="/img/otimizadas/capa_coletanea-520.webp 520w, /img/otimizadas/capa_coletanea-1000.webp 1000w" sizes="(max-width: 900px) 45vw, 220px" width="220" height="220" alt="Capa da coletânea Hate Records, volume 1" loading="lazy" decoding="async" />
+            </picture></li>
+            <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/flyer_mantra_musical-520.avif 520w, /img/otimizadas/flyer_mantra_musical-1000.avif 1000w" sizes="(max-width: 900px) 45vw, 220px" />
+              <img src="/img/otimizadas/flyer_mantra_musical-520.webp" srcset="/img/otimizadas/flyer_mantra_musical-520.webp 520w, /img/otimizadas/flyer_mantra_musical-1000.webp 1000w" sizes="(max-width: 900px) 45vw, 220px" width="220" height="220" alt="Cartaz do evento Mantra Musical, com sorteio de tatuagem e brindes" loading="lazy" decoding="async" />
+            </picture></li>
+            <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/capa_playlist_punkhc-520.avif 520w, /img/otimizadas/capa_playlist_punkhc-1000.avif 1000w" sizes="(max-width: 900px) 45vw, 220px" />
+              <img src="/img/otimizadas/capa_playlist_punkhc-520.webp" srcset="/img/otimizadas/capa_playlist_punkhc-520.webp 520w, /img/otimizadas/capa_playlist_punkhc-1000.webp 1000w" sizes="(max-width: 900px) 45vw, 220px" width="220" height="220" alt="Capa da playlist 100% Punk Hardcore da Hate Records" loading="lazy" decoding="async" />
+            </picture></li>
+            <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/capa_playlist_indie-520.avif 520w, /img/otimizadas/capa_playlist_indie-1000.avif 1000w" sizes="(max-width: 900px) 45vw, 220px" />
+              <img src="/img/otimizadas/capa_playlist_indie-520.webp" srcset="/img/otimizadas/capa_playlist_indie-520.webp 520w, /img/otimizadas/capa_playlist_indie-1000.webp 1000w" sizes="(max-width: 900px) 45vw, 220px" width="220" height="220" alt="Capa da playlist 100% Pop Indie Rock da Hate Records" loading="lazy" decoding="async" />
+            </picture></li>
+            <li><picture>
+              <source type="image/avif" srcset="/img/otimizadas/flyer_tambaqui_rock_fest-520.avif 520w, /img/otimizadas/flyer_tambaqui_rock_fest-1000.avif 1000w" sizes="(max-width: 900px) 45vw, 220px" />
+              <img src="/img/otimizadas/flyer_tambaqui_rock_fest-520.webp" srcset="/img/otimizadas/flyer_tambaqui_rock_fest-520.webp 520w, /img/otimizadas/flyer_tambaqui_rock_fest-1000.webp 1000w" sizes="(max-width: 900px) 45vw, 220px" width="220" height="220" alt="Cartaz da final do concurso de bandas Tambaqui Rock Fest" loading="lazy" decoding="async" />
+            </picture></li>
+          </ul>
+          <a class="btn btn--contorno" href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
+        </div>
+      </section>
+
+      <section id="sessions" class="bloco" aria-labelledby="t-sessions">
+        <div class="bloco__miolo sessions">
+          <picture>
+              <source type="image/avif" srcset="/img/otimizadas/banner_hls_quadrado-520.avif 520w, /img/otimizadas/banner_hls_quadrado-1000.avif 1000w" sizes="240px" />
+              <img src="/img/otimizadas/banner_hls_quadrado-520.webp" srcset="/img/otimizadas/banner_hls_quadrado-520.webp 520w, /img/otimizadas/banner_hls_quadrado-1000.webp 1000w" sizes="240px" width="240" height="240" alt="Banner da primeira temporada da Hate Live Sessions" loading="lazy" decoding="async" />
+            </picture>
+          <div>
+            <p class="bloco__sobretitulo">Hate Live Sessions</p>
+            <h2 id="t-sessions">As sessões ao vivo</h2>
+            <p class="texto-suave">Vídeos das sessões gravadas e, em breve, inscrições para as próximas bandas.</p>
+            <a class="btn btn--contorno" href="/formularioInscricao.html">Ver sessões</a>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
+
+      <section id="orcamento" class="bloco orcamento" aria-labelledby="t-orcamento">
+        <div class="bloco__miolo">
+          <!-- PREENCHER: confirmar com o dono o texto do fechamento -->
+          <h2 id="t-orcamento">Sua banda <span>no próximo nível</span></h2>
+          <p class="gotico orcamento__frase">peça seu orçamento</p>
+          <a class="btn btn--acao btn--grande" href="https://wa.me/PREENCHER-WHATSAPP?text=Ol%C3%A1%2C%20Hate%20Records!%20Quero%20um%20or%C3%A7amento%20de%20mixagem%2Fmasteriza%C3%A7%C3%A3o.%0AG%C3%AAnero%3A%0AQuantidade%20de%20faixas%3A%0APrazo%20desejado%3A" target="_blank" rel="noopener noreferrer">Peça um orçamento</a>
+        </div>
+      </section>
     </main>
     <!-- rodape:inicio -->
     <footer class="rodape">
