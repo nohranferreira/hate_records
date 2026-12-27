@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inscrição Hate Live Sessions | Hate Records</title>
-    <meta name="description" content="Inscreva sua banda na Hate Live Sessions, da Hate Records, e assista aos vídeos das sessões." />
+    <title>Hate Live Sessions | Hate Records</title>
+    <meta name="description" content="Assista às sessões da Hate Live Sessions, gravadas pela Hate Records. Inscrições para as próximas bandas em breve." />
     <link rel="canonical" href="https://hate-records.vercel.app/formularioInscricao.html" />
     <meta name="theme-color" content="#111111" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -12,8 +12,8 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Hate Records" />
-    <meta property="og:title" content="Inscrição Hate Live Sessions | Hate Records" />
-    <meta property="og:description" content="Inscreva sua banda na Hate Live Sessions, da Hate Records, e assista aos vídeos das sessões." />
+    <meta property="og:title" content="Hate Live Sessions | Hate Records" />
+    <meta property="og:description" content="Assista às sessões da Hate Live Sessions, gravadas pela Hate Records. Inscrições para as próximas bandas em breve." />
     <meta property="og:url" content="https://hate-records.vercel.app/formularioInscricao.html" />
     <meta property="og:image" content="https://hate-records.vercel.app/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -25,12 +25,11 @@
     <link rel="stylesheet" href="/styles/tokens.css" />
     <link rel="stylesheet" href="/styles/base.css" />
     <link rel="stylesheet" href="/styles/components.css" />
-    <link rel="stylesheet" href="./styles/reset.css" />
-    <link rel="stylesheet" href="./styles/body.css" />
+    <link rel="stylesheet" href="/styles/paginas.css" />
     <script src="/scripts/menu.js"></script>
     <script src="/scripts/embeds.js" defer></script>
-  </head>
-  <body>
+    </head>
+  <body class="fundo-pontos">
     <!-- cabecalho:inicio -->
     <header class="topo">
       <a class="topo__logo" href="/">
@@ -56,54 +55,24 @@
     </header>
     <!-- cabecalho:fim -->
     <main>
-      <section>
-        <picture>
-          <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="320px" />
-          <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="320px" alt="" class="foto_nohran" />
-        </picture>
-        <div class="hls_youtube">
+      <article class="pagina">
+        <header class="pagina__cabeca">
+          <picture>
+            <source type="image/avif" srcset="/img/otimizadas/logo_hls-320.avif 320w, /img/otimizadas/logo_hls-640.avif 640w" sizes="320px" />
+            <img class="pagina__logo pagina__logo--larga" src="/img/otimizadas/logo_hls-640.webp" srcset="/img/otimizadas/logo_hls-320.webp 320w, /img/otimizadas/logo_hls-640.webp 640w" sizes="320px" width="320" height="240" alt="Logotipo da Hate Live Sessions" />
+          </picture>
+          <h1>Hate Live Sessions</h1>
+        </header>
+        <p class="em-breve">Inscrições para as próximas bandas em breve</p>
+        <h2>Assista às sessões</h2>
+        <div class="videos">
           <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/Yvfs576DnMc" data-titulo="Vídeo da Hate Live Sessions 1"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
           <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/beUeT8txSMc" data-titulo="Vídeo da Hate Live Sessions 2"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
           <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/w6_0FI6dItM" data-titulo="Vídeo da Hate Live Sessions 3"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
           <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/BEbtoguOGnc" data-titulo="Vídeo da Hate Live Sessions 4"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
           <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/M9hX37zn_k8" data-titulo="Vídeo da Hate Live Sessions 5"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
         </div>
-        <div class="titulo">
-          <h1>Inscrições Em Breve</h1>
-        </div>
-        <!-- <div class="formHLS">
-					<div class="formHLS__itens">
-						<picture>
-						  <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="200px" />
-						  <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="200px" alt="" width="200px" />
-						</picture>
-						<form >
-							<div class="formHLS__itens-item">
-								<label for="">Nome da Banda</label><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">E-mail para contato</label><input type="email" />
-							</div>
-							<div class="formHLS__itens-item"><label for="">Cidade</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Quantidade de Integrantes</label
-								><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">Nome dos integrantes</label><input type="text" />
-							</div class="formHLS__itens-item">
-							<div class="formHLS__itens-item"><label for="">Estilo</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Release</label
-								><textarea id="meu-editor" cols="30" rows="5"></textarea>
-							</div>
-						</form>
-						<div>
-							<button class="botao__form">Enviar</button>
-						</div>
-					</div>
-				</div> -->
-      </section>
+      </article>
     </main>
     <!-- rodape:inicio -->
     <footer class="rodape">
