@@ -294,3 +294,90 @@ textarea {
 iframe[src^="https://open.spotify.com/"] {
 	border-radius: 12px;
 }
+
+/* ---- Formulário de inscrição ---- */
+.formHLS__aviso {
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.formHLS__itens-item input:focus-visible,
+textarea:focus-visible,
+.botao__form:focus-visible,
+.formHLS__consentimento a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Campo escondido para pegar robôs: pessoas não veem nem alcançam por teclado. */
+.campo-armadilha {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.formHLS__consentimento {
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  max-width: 30rem;
+  margin: 10px auto;
+  text-align: left;
+}
+
+.formHLS__itens-item.formHLS__consentimento input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  flex: none;
+}
+
+.formHLS__consentimento a {
+  color: #ff6b6b;
+}
+
+.botao__form:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.status-form {
+  min-height: 1.5em;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+}
+
+.status-form--ok {
+  color: #7be07b;
+}
+
+.status-form--erro {
+  color: #ff8b8b;
+}
+
+.erro-campo {
+  margin: -10px 0 10px;
+  color: #ff8b8b;
+  font-family: "Oswald", sans-serif;
+  font-size: 14px;
+}
+
+.formHLS__itens-item input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  outline: 2px solid #ff8b8b;
+}
+
+.formHLS__aviso {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .botao__form {
+    padding: 8px 3rem;
+  }
+}

@@ -102,8 +102,8 @@
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen
-          
- loading="lazy"></iframe>
+            loading="lazy"
+          ></iframe>
           <iframe
             width="560"
             height="315"
@@ -112,8 +112,8 @@
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen
-          
- loading="lazy"></iframe>
+            loading="lazy"
+          ></iframe>
           <iframe
             width="560"
             height="315"
@@ -122,8 +122,8 @@
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen
-          
- loading="lazy"></iframe>
+            loading="lazy"
+          ></iframe>
           <iframe
             width="560"
             height="315"
@@ -132,8 +132,8 @@
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen
-          
- loading="lazy"></iframe>
+            loading="lazy"
+          ></iframe>
           <iframe
             width="560"
             height="315"
@@ -142,44 +142,67 @@
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen
-          
- loading="lazy"></iframe>
+            loading="lazy"
+          ></iframe>
         </div>
         <div class="titulo">
-          <h1>Inscrições Em Breve</h1>
+          <h1>Inscrições Hate Live Sessions</h1>
         </div>
-        <!-- <div class="formHLS">
-					<div class="formHLS__itens">
-						<picture>
-						  <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="200px" />
-						  <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="200px" alt="" width="200px" />
-						</picture>
-						<form >
-							<div class="formHLS__itens-item">
-								<label for="">Nome da Banda</label><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">E-mail para contato</label><input type="email" />
-							</div>
-							<div class="formHLS__itens-item"><label for="">Cidade</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Quantidade de Integrantes</label
-								><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">Nome dos integrantes</label><input type="text" />
-							</div class="formHLS__itens-item">
-							<div class="formHLS__itens-item"><label for="">Estilo</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Release</label
-								><textarea id="meu-editor" cols="30" rows="5"></textarea>
-							</div>
-						</form>
-						<div>
-							<button class="botao__form">Enviar</button>
-						</div>
-					</div>
-				</div> -->
+        <div class="formHLS">
+          <div class="formHLS__itens">
+            <picture>
+              <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="200px" />
+              <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="200px" alt="Logotipo da Hate Live Sessions" width="200" height="150" />
+            </picture>
+            <form id="form-inscricao" action="/api/inscricao" method="post">
+              <p class="formHLS__aviso">Todos os campos são obrigatórios.</p>
+              <div class="formHLS__itens-item">
+                <label for="nome_banda">Nome da banda</label>
+                <input id="nome_banda" name="nome_banda" type="text" maxlength="120" autocomplete="organization" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="email">E-mail para contato</label>
+                <input id="email" name="email" type="email" maxlength="254" autocomplete="email" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="cidade">Cidade</label>
+                <input id="cidade" name="cidade" type="text" maxlength="120" autocomplete="address-level2" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="qtd_integrantes">Quantidade de integrantes</label>
+                <input id="qtd_integrantes" name="qtd_integrantes" type="number" min="1" max="30" inputmode="numeric" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="integrantes">Nome dos integrantes</label>
+                <input id="integrantes" name="integrantes" type="text" maxlength="1000" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="estilo">Estilo</label>
+                <input id="estilo" name="estilo" type="text" maxlength="120" required />
+              </div>
+              <div class="formHLS__itens-item">
+                <label for="release_banda">Release</label>
+                <textarea id="release_banda" name="release_banda" cols="30" rows="5" maxlength="3000" required></textarea>
+              </div>
+              <div class="campo-armadilha" aria-hidden="true">
+                <label for="website">Não preencha este campo</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="formHLS__itens-item formHLS__consentimento">
+                <input type="checkbox" id="consentimento" name="consentimento" required />
+                <label for="consentimento">
+                  Li e concordo com o
+                  <a href="/privacidade.html" target="_blank" rel="noopener noreferrer">Aviso de Privacidade</a>
+                  e confirmo que posso informar o nome dos integrantes.
+                </label>
+              </div>
+              <div class="formHLS__itens-item">
+                <button type="submit" class="botao__form">Enviar inscrição</button>
+              </div>
+              <p id="status-form" class="status-form" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
       </section>
     </main>
     <footer>
@@ -216,5 +239,6 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.js" integrity="sha384-UpSTlZpLDzenAXs6CRRa5gU7uk1xaEJy+7uIz+c0niFDR3yuAlqzV7w0SgZhmEX3" crossorigin="anonymous"></script>
     <script src="./scripts/loopVideo.js"></script>
     <script src="./scripts/menuHaburguer.js"></script>
+    <script src="./scripts/inscricao.js"></script>
   </body>
 </html>
