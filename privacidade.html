@@ -20,16 +20,12 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Logotipo da Hate Records em fundo preto" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles/fonts.css" />
     <link rel="stylesheet" href="./styles/header.css" />
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/footer.css" />
     <link rel="stylesheet" href="./styles/body.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
     <video
@@ -66,17 +62,13 @@
               <a
                 class="cabecalho__menu-lista-link"
                 href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166"
-                target="_blank" rel="noopener noreferrer"
-                ><i class="fi fi-brands-spotify"></i
-              ></a>
+                target="_blank" rel="noopener noreferrer" aria-label="Spotify da Hate Records (abre em nova aba)"><i class="icone icone--spotify" aria-hidden="true"></i></a>
             </li>
             <li>
               <a
                 class="cabecalho__menu-lista-link"
                 href="https://www.youtube.com/@HateRecords"
-                target="_blank" rel="noopener noreferrer"
-                ><i class="fi fi-brands-youtube"></i
-              ></a>
+                target="_blank" rel="noopener noreferrer" aria-label="YouTube da Hate Records (abre em nova aba)"><i class="icone icone--youtube" aria-hidden="true"></i></a>
             </li>
           </ul>
         </nav>
@@ -159,7 +151,7 @@
               <tr>
                 <th scope="row">Conteúdo de terceiros na página</th>
                 <td>Endereço IP e dados do navegador, enviados direto a esses terceiros quando a página carrega.</td>
-                <td>Mostrar players do Spotify e do YouTube, fontes e ícones.</td>
+                <td>Mostrar os players do Spotify e os vídeos do YouTube.</td>
                 <td>Legítimo interesse (art. 7º, IX).</td>
                 <td>Definido por cada terceiro, nas políticas deles.</td>
               </tr>
@@ -187,8 +179,8 @@
             Nos nossos testes ele não gravou cookies, mas contata servidores do Google.
           </li>
           <li>
-            <strong>Fontes, ícones e scripts:</strong> Google Fonts, jsDelivr e Flaticon recebem seu endereço IP
-            para entregar esses arquivos.
+            <strong>Fontes, ícones e scripts:</strong> são entregues pelo próprio site. Nenhum terceiro recebe
+            seu endereço IP por causa deles.
           </li>
         </ul>
         <p>
@@ -218,9 +210,9 @@
                 <td>Entregar o site e receber o formulário.</td>
               </tr>
               <tr>
-                <th scope="row">Spotify, Google/YouTube, Google Fonts, jsDelivr e Flaticon</th>
+                <th scope="row">Spotify e Google/YouTube</th>
                 <td>Controladores independentes: cada um decide como usa os dados que recebe.</td>
-                <td>Exibir players, vídeos, fontes, ícones e scripts.</td>
+                <td>Exibir os players e os vídeos incorporados.</td>
               </tr>
             </tbody>
           </table>
@@ -289,25 +281,19 @@
             <a
               class="rodape__menu-lista-link"
               href="https://www.instagram.com/haterecords/"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-instagram"></i
-            ></a>
+              target="_blank" rel="noopener noreferrer" aria-label="Instagram da Hate Records (abre em nova aba)"><i class="icone icone--instagram" aria-hidden="true"></i></a>
           </li>
           <li>
             <a
               class="rodape__menu-lista-link"
               href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-spotify"></i
-            ></a>
+              target="_blank" rel="noopener noreferrer" aria-label="Spotify da Hate Records (abre em nova aba)"><i class="icone icone--spotify" aria-hidden="true"></i></a>
           </li>
           <li>
             <a
               class="rodape__menu-lista-link"
               href="https://www.youtube.com/@HateRecords"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-youtube"></i
-            ></a>
+              target="_blank" rel="noopener noreferrer" aria-label="YouTube da Hate Records (abre em nova aba)"><i class="icone icone--youtube" aria-hidden="true"></i></a>
           </li>
         </ul>
         <p>todos os direitos reservados - Hate Records 2023</p>

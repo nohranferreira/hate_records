@@ -508,3 +508,32 @@ mark.pendente {
 .texto-legal__versao {
   text-align: center;
 }
+
+/* ---- Ícones de marca (SVG do Simple Icons, CC0): herdam a cor e o tamanho do texto ---- */
+.icone {
+  display: inline-block;
+  box-sizing: content-box; /* o reset do site usa border-box, que comeria o padding-left dos menus */
+  width: 1em;
+  height: 1.5em;
+  line-height: 1;
+  vertical-align: top;
+  background-color: currentColor;
+  background-clip: content-box;
+  -webkit-mask: center / 1em 1em no-repeat content-box content-box;
+  mask: center / 1em 1em no-repeat content-box content-box;
+}
+
+.icone--spotify {
+  -webkit-mask-image: url("../img/icones/spotify.svg");
+  mask-image: url("../img/icones/spotify.svg");
+}
+
+.icone--youtube {
+  -webkit-mask-image: url("../img/icones/youtube.svg");
+  mask-image: url("../img/icones/youtube.svg");
+}
+
+.icone--instagram {
+  -webkit-mask-image: url("../img/icones/instagram.svg");
+  mask-image: url("../img/icones/instagram.svg");
+}
