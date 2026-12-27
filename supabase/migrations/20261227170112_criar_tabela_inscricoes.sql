@@ -33,3 +33,7 @@ create unique index inscricoes_email_unico on public.inscricoes (email);
 
 alter table public.inscricoes enable row level security;
 revoke all on table public.inscricoes from anon, authenticated;
+
+-- O servidor usa a chave secreta (papel service_role). Garantimos o acesso de forma explícita,
+-- porque projetos novos podem não expor tabelas criadas por SQL automaticamente.
+grant select, insert, update, delete on table public.inscricoes to service_role;
