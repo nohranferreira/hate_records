@@ -30,6 +30,11 @@ async function run({ server, browser, lib, assert }) {
   const nav = await page.evaluate(() => [...document.querySelectorAll('a[href^="/#"]')].map((a) => a.getAttribute('href').slice(2)).filter((id) => !document.getElementById(id)));
   assert.ok(nav.length === 0, 'âncoras do menu (/#servicos, /#trabalhos) existem na página' + (nav.length ? ' — faltam: ' + nav.join(',') : ''));
   assert.ok(issues.length === 0, 'sem erros de console/CSP/rede' + (issues.length ? ' — ' + issues.slice(0, 2).join(' ; ') : ''));
+  // numeração decorativa dos serviços: enfeite não é texto (contraste 1,18 reprovado no Lighthouse)
+  assert.equal(await page.locator('.servico__n').count(), 0, 'numeração decorativa não existe como texto no DOM');
+  const nums = await page.locator('.servico').evaluateAll((as) => as.map((a) => a.dataset.n));
+  assert.ok(nums.join() === '01,02', 'os serviços carregam a numeração em data-n (desenhada por CSS): ' + nums.join());
+
   await context.close();
 
   // âncoras do menu: a seção não pode ficar escondida atrás do topo fixo

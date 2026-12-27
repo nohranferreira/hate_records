@@ -30,7 +30,7 @@
 .servico { position: relative; padding: var(--espaco-4); border: 1px solid var(--cor-borda); background: var(--cor-superficie); overflow: hidden; }
 .servico h3 { color: var(--cor-acao); font-size: 1.8rem; }
 .servico p { margin: 0; color: var(--cor-texto-suave); }
-.servico__n { position: absolute; top: 0; right: 1rem; font-family: var(--fonte-titulo); font-weight: 700; font-size: 4.5rem; line-height: 1; color: rgba(255, 255, 255, 0.07); }
+.servico::after { content: attr(data-n); position: absolute; top: 0; right: 1rem; font-family: var(--fonte-titulo); font-weight: 700; font-size: 4.5rem; line-height: 1; color: rgba(255, 255, 255, 0.07); pointer-events: none; }
 
 /* ---- 3. como funciona ---- */
 .passos { display: grid; gap: var(--espaco-4); margin: var(--espaco-4) 0 0; padding: 0; list-style: none; counter-reset: passo; }
