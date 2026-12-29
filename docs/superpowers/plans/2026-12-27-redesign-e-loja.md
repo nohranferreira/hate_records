@@ -255,3 +255,7 @@ Arquivos antigos (`styles/body.css`, `header.css`, `footer.css`, `reset.css`, `s
 - **Cobertura do design doc:** páginas e blocos (Tasks 3, 4, 7), identidade e logos (2, 3), player opcional e com falhas (5), orçamento por WhatsApp (3, 4), Spotify/YouTube sob clique (6), acessibilidade e teclado (1, 3), SEO e JSON-LD (9), loja e plataforma (8, 12), restrições de publicação e CSP (0, 9, 11), critérios de sucesso (9, 11). Fora de escopo mantido: formulário e aviso ficam na outra branch.
 - **Consistência de nomes:** `data/produtos.json` (Task 8) é o mesmo usado em 9, 11 e 12; `#slot-player` (4) é o que a Task 5 e a 11 alteram; o `href` único do WhatsApp é validado por `check_conteudo.py` (3, 4, 11); `PAGES` e `VIEWPORTS` de `lib.js` são usados em todos os specs.
 - **Proporção:** o plano usa assinaturas, contratos de marcação e asserções; o código fica para quem implementa.
+
+## Pendências da loja (removidas dos comentários de loja.html em 29/12/2026, para a home poder ir ao ar)
+- Em loja.html, na lista `loja__info`: confirmar com a plataforma e acrescentar Pix, parcelamento, frete por CEP e política de troca.
+- Em loja.html, junto aos filtros: link da tabela de medidas, quando o fornecedor de impressão estiver definido.
