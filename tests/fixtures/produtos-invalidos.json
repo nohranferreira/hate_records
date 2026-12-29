@@ -1,0 +1,68 @@
+[
+  {
+    "id": "camiseta-hate-preta",
+    "nome": "Camiseta Hate Preta",
+    "categoria": "camisetas",
+    "imagem": "/img/otimizadas/capa_coletanea-520.webp",
+    "alt": "Camiseta preta com a logo da Hate Records",
+    "a_partir_de": "R$ 89,90",
+    "url": "https://loja.exemplo.com/camiseta-hate-preta"
+  },
+  {
+    "id": "sem-imagem",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": "https://loja.exemplo.com/caneca-hate"
+  },
+  {
+    "id": "sem-url",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "/img/otimizadas/capa_playlist_punkhc-520.webp",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": ""
+  },
+  {
+    "id": "categoria-ruim",
+    "nome": "Caneca Hate Records",
+    "categoria": "moletons",
+    "imagem": "/img/otimizadas/capa_playlist_punkhc-520.webp",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": "https://loja.exemplo.com/caneca-hate"
+  },
+  {
+    "id": "url-http",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "/img/otimizadas/capa_playlist_punkhc-520.webp",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": "http://loja.exemplo.com/x"
+  },
+  {
+    "id": "imagem-externa",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "https://malicioso.example/x.png",
+    "alt": "Caneca preta com a logo da Hate Records",
+    "a_partir_de": null,
+    "url": "https://loja.exemplo.com/caneca-hate"
+  },
+  {
+    "id": "sem-alt",
+    "nome": "Caneca Hate Records",
+    "categoria": "canecas",
+    "imagem": "/img/otimizadas/capa_playlist_punkhc-520.webp",
+    "alt": "",
+    "a_partir_de": null,
+    "url": "https://loja.exemplo.com/caneca-hate"
+  },
+  {
+    "id": "faltando-tudo"
+  }
+]

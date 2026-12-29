@@ -1,0 +1,17 @@
+/* Páginas de texto: Quem somos e Hate Live Sessions. */
+.pagina { max-width: 52rem; margin: 0 auto; padding: var(--espaco-5) var(--espaco-4) var(--espaco-6); }
+.pagina__cabeca { display: flex; flex-direction: column; align-items: center; gap: var(--espaco-3); margin-bottom: var(--espaco-5); text-align: center; }
+.pagina__cabeca h1 { margin: 0; font-size: clamp(2.4rem, 9vw, 4rem); }
+.pagina__logo { width: 160px; height: 160px; }
+.pagina__logo--larga { width: 320px; height: 240px; max-width: 100%; }
+.pagina h2 { margin-top: var(--espaco-5); font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--cor-acao); }
+.pagina p { color: var(--cor-texto-suave); max-width: 65ch; }
+.pagina__intro { color: var(--cor-texto); font-size: 1.15rem; }
+
+.chamada { margin-top: var(--espaco-6); padding: var(--espaco-5) var(--espaco-4); text-align: center; border: 1px solid var(--cor-borda); background: var(--cor-superficie); }
+.chamada h2 { margin-top: 0; color: var(--cor-texto); }
+.chamada p { margin-left: auto; margin-right: auto; }
+
+.em-breve { display: inline-block; margin: 0 0 var(--espaco-4); padding: 0.6rem 1rem; border: 1px solid var(--cor-destaque); color: var(--cor-destaque) !important; font-family: var(--fonte-titulo); letter-spacing: 0.08em; text-transform: uppercase; }
+.videos { display: grid; gap: var(--espaco-3); margin-top: var(--espaco-4); }
+@media (min-width: 900px) { .videos { grid-template-columns: 1fr 1fr; } }

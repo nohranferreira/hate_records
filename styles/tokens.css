@@ -1,0 +1,30 @@
+/* Variáveis do site. Mudou uma cor ou um espaço? Mude aqui, só aqui. */
+:root {
+  /* cores */
+  --cor-fundo: #0a0a0a;
+  --cor-superficie: #141414;
+  --cor-acao: #e80404;
+  --cor-destaque: #ffb020;
+  --cor-texto: #ffffff;
+  --cor-texto-suave: #c4c4c4;
+  --cor-borda: rgba(255, 255, 255, 0.18);
+
+  /* fontes */
+  --fonte-titulo: "Oswald", Impact, "Arial Narrow", sans-serif;
+  --fonte-gotica: "UnifrakturCook", "Old English Text MT", serif;
+  --fonte-texto: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* medidas */
+  --raio: 6px;
+  --largura-max: 1200px;
+  --espaco-1: 0.25rem;
+  --espaco-2: 0.5rem;
+  --espaco-3: 1rem;
+  --espaco-4: 1.5rem;
+  --espaco-5: 2.5rem;
+  --espaco-6: 4rem;
+
+  /* tempos */
+  --tempo-rapido: 150ms;
+  --tempo-medio: 300ms;
+}

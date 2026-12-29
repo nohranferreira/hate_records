@@ -1,0 +1,5 @@
+.t-titulo { font-family: var(--fonte-titulo); font-weight: 700; }
+.t-gotico { font-family: var(--fonte-gotica); font-weight: 700; }
+.t-acao { background: var(--cor-acao); color: var(--cor-texto); border: 0; padding: 12px 20px; }
+.anima { animation: gira 2s linear infinite; transition: opacity 1s; }
+@keyframes gira { from { opacity: 1; } to { opacity: 0.5; } }

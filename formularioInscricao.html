@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inscrição Hate Live Sessions | Hate Records</title>
-    <meta name="description" content="Inscreva sua banda na Hate Live Sessions, da Hate Records, e assista aos vídeos das sessões." />
+    <title>Hate Live Sessions | Hate Records</title>
+    <meta name="description" content="Assista às sessões da Hate Live Sessions, gravadas pela Hate Records. Inscrições para as próximas bandas em breve." />
     <link rel="canonical" href="https://hate-records.vercel.app/formularioInscricao.html" />
     <meta name="theme-color" content="#111111" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -12,209 +12,78 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Hate Records" />
-    <meta property="og:title" content="Inscrição Hate Live Sessions | Hate Records" />
-    <meta property="og:description" content="Inscreva sua banda na Hate Live Sessions, da Hate Records, e assista aos vídeos das sessões." />
+    <meta property="og:title" content="Hate Live Sessions | Hate Records" />
+    <meta property="og:description" content="Assista às sessões da Hate Live Sessions, gravadas pela Hate Records. Inscrições para as próximas bandas em breve." />
     <meta property="og:url" content="https://hate-records.vercel.app/formularioInscricao.html" />
     <meta property="og:image" content="https://hate-records.vercel.app/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Logotipo da Hate Records em fundo preto" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="./styles/header.css" />
-    <link rel="stylesheet" href="./styles/reset.css" />
-    <link rel="stylesheet" href="./styles/footer.css" />
-    <link rel="stylesheet" href="./styles/body.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.css" integrity="sha384-WDy11dc+3v52BOTt9WHuWenX6bjqGVBwYrU4XtgPIrneMtg1bXhpmWEZECSNrasO" crossorigin="anonymous" />
-  </head>
-  <body>
-    <video
-      class="video-background"
-      src="/img/otimizadas/video_2.mp4" poster="/img/otimizadas/video_2_poster.webp" playsinline aria-hidden="true"
-      autoplay
-      loop
-      muted
-    ></video>
-    <header>
-      <div class="cabecalho">
-        <div class="cabecalho__logo">
-          <a href="./index.html">
-            <picture>
-              <source type="image/avif" srcset="img/otimizadas/logo_hate-160.avif 160w, img/otimizadas/logo_hate-320.avif 320w" sizes="80px" />
-              <img src="img/otimizadas/logo_hate-320.webp" srcset="img/otimizadas/logo_hate-160.webp 160w, img/otimizadas/logo_hate-320.webp 320w" sizes="80px" alt="Hate Records" width="80px" height="80px" />
-            </picture>
-          </a>
-        </div>
-        <button class="menu-hamburguer">
-          <div class="bar"></div>
-          <div class="bar"></div>
-          <div class="bar"></div>
-        </button>
-        <nav class="cabecalho__menu">
-          <ul class="cabecalho__menu-lista">
-            <!-- <li>
-							<a class="cabecalho__menu-lista-link" href="">Loja</a>
-						</li> -->
-            <!-- <li>
-              <a class="cabecalho__menu-lista-link" href="">Mix & Master</a>
-            </li> -->
-            <li>
-              <a class="cabecalho__menu-lista-link active" href=""
-                >Hate Live Sessions</a
-              >
-            </li>
-            <li>
-              <a class="cabecalho__menu-lista-link" href="quemsomos.html"
-                >Quem somos</a
-              >
-            </li>
-            <li>
-              <a class="cabecalho__menu-lista-link" href=""
-                ><i class="fi fi-brands-spotify"></i
-              ></a>
-            </li>
-            <li>
-              <a class="cabecalho__menu-lista-link" href=""
-                ><i class="fi fi-brands-youtube"></i
-              ></a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <main>
-      <section>
+    <link rel="preload" href="/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles/fonts.css" />
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/components.css" />
+    <link rel="stylesheet" href="/styles/paginas.css" />
+    <script src="/scripts/menu.js"></script>
+    <script src="/scripts/embeds.js" defer></script>
+    </head>
+  <body class="fundo-pontos">
+    <!-- cabecalho:inicio -->
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+      <a class="topo__logo" href="/">
         <picture>
-          <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="320px" />
-          <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="320px" alt="" class="foto_nohran" />
+          <source type="image/avif" srcset="/img/otimizadas/logo_hate-160.avif 160w, /img/otimizadas/logo_hate-320.avif 320w" sizes="48px" />
+          <img src="/img/otimizadas/logo_hate-320.webp" srcset="/img/otimizadas/logo_hate-160.webp 160w, /img/otimizadas/logo_hate-320.webp 320w" sizes="48px" width="48" height="48" alt="Hate Records, página inicial" />
         </picture>
-        <div class="hls_youtube">
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/Yvfs576DnMc?si=ouDGvoYmEitvNH2N"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          
- loading="lazy"></iframe>
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/beUeT8txSMc?si=n7_PnuhOLjLHjaAt"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          
- loading="lazy"></iframe>
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/w6_0FI6dItM?si=SnMseNen8TyDS19Z"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          
- loading="lazy"></iframe>
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/BEbtoguOGnc?si=WtT7SG0FhR5ICn-L"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          
- loading="lazy"></iframe>
-          <iframe
-            width="560"
-            height="315"
-            src="https://www.youtube-nocookie.com/embed/M9hX37zn_k8?si=BqPGbiFOLly48i3P"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          
- loading="lazy"></iframe>
-        </div>
-        <div class="titulo">
-          <h1>Inscrições Em Breve</h1>
-        </div>
-        <!-- <div class="formHLS">
-					<div class="formHLS__itens">
-						<picture>
-						  <source type="image/avif" srcset="./img/otimizadas/logo_hls-320.avif 320w, ./img/otimizadas/logo_hls-640.avif 640w" sizes="200px" />
-						  <img src="./img/otimizadas/logo_hls-640.webp" srcset="./img/otimizadas/logo_hls-320.webp 320w, ./img/otimizadas/logo_hls-640.webp 640w" sizes="200px" alt="" width="200px" />
-						</picture>
-						<form >
-							<div class="formHLS__itens-item">
-								<label for="">Nome da Banda</label><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">E-mail para contato</label><input type="email" />
-							</div>
-							<div class="formHLS__itens-item"><label for="">Cidade</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Quantidade de Integrantes</label
-								><input type="text" />
-							</div>
-							<div class="formHLS__itens-item">
-								<label for="">Nome dos integrantes</label><input type="text" />
-							</div class="formHLS__itens-item">
-							<div class="formHLS__itens-item"><label for="">Estilo</label><input type="text" /></div>
-							<div class="formHLS__itens-item">
-								<label for="">Release</label
-								><textarea id="meu-editor" cols="30" rows="5"></textarea>
-							</div>
-						</form>
-						<div>
-							<button class="botao__form">Enviar</button>
-						</div>
-					</div>
-				</div> -->
-      </section>
-    </main>
-    <footer>
-      <div class="rodape">
-        <ul class="rodape__menu-lista">
-          <li>
-            <a
-              class="rodape__menu-lista-link"
-              href="https://www.instagram.com/haterecords/"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-instagram"></i
-            ></a>
-          </li>
-          <li>
-            <a
-              class="rodape__menu-lista-link"
-              href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-spotify"></i
-            ></a>
-          </li>
-          <li>
-            <a
-              class="rodape__menu-lista-link"
-              href="https://www.youtube.com/@HateRecords"
-              target="_blank" rel="noopener noreferrer"
-              ><i class="fi fi-brands-youtube"></i
-            ></a>
-          </li>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle__barras" aria-hidden="true"></span>
+        <span class="visualmente-oculto">Menu</span>
+      </button>
+      <nav id="menu-principal" class="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li><a href="/#servicos">Serviços</a></li>
+          <li><a href="/#trabalhos">Trabalhos</a></li>
+          <li><a href="/formularioInscricao.html" aria-current="page">Hate Live Sessions</a></li>
+          <li><a href="/quemsomos.html">Quem somos</a></li>
+          <li><a href="/loja.html">Loja</a></li>
         </ul>
-        <p>todos os direitos reservados - Hate Records 2023</p>
-      </div>
+      </nav>
+      <a class="btn btn--acao topo__cta" href="https://wa.me/5519987711276?text=Ol%C3%A1%2C%20Hate%20Records!%20Quero%20um%20or%C3%A7amento%20de%20mixagem%2Fmasteriza%C3%A7%C3%A3o.%0AG%C3%AAnero%3A%0AQuantidade%20de%20faixas%3A%0APrazo%20desejado%3A" target="_blank" rel="noopener noreferrer">Peça um orçamento</a>
+    </header>
+    <!-- cabecalho:fim -->
+    <main id="conteudo" tabindex="-1">
+      <article class="pagina">
+        <header class="pagina__cabeca">
+          <picture>
+            <source type="image/avif" srcset="/img/otimizadas/logo_hls-320.avif 320w, /img/otimizadas/logo_hls-640.avif 640w" sizes="320px" />
+            <img class="pagina__logo pagina__logo--larga" src="/img/otimizadas/logo_hls-640.webp" srcset="/img/otimizadas/logo_hls-320.webp 320w, /img/otimizadas/logo_hls-640.webp 640w" sizes="320px" width="320" height="240" alt="Logotipo da Hate Live Sessions" />
+          </picture>
+          <h1>Hate Live Sessions</h1>
+        </header>
+        <p class="em-breve">Inscrições para as próximas bandas em breve</p>
+        <h2>Assista às sessões</h2>
+        <div class="videos">
+          <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/Yvfs576DnMc" data-titulo="Vídeo da Hate Live Sessions 1"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
+          <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/beUeT8txSMc" data-titulo="Vídeo da Hate Live Sessions 2"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
+          <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/w6_0FI6dItM" data-titulo="Vídeo da Hate Live Sessions 3"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
+          <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/BEbtoguOGnc" data-titulo="Vídeo da Hate Live Sessions 4"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
+          <div class="embed" data-embed="youtube" data-src="https://www.youtube-nocookie.com/embed/M9hX37zn_k8" data-titulo="Vídeo da Hate Live Sessions 5"><button class="embed__botao" type="button"><span class="icone icone--youtube" aria-hidden="true"></span><span>Assistir no YouTube</span></button></div>
+        </div>
+      </article>
+    </main>
+    <!-- rodape:inicio -->
+    <footer class="rodape">
+      <ul class="rodape__redes">
+        <li><a href="https://www.instagram.com/haterecords/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Hate Records (abre em nova aba)"><span class="icone icone--instagram" aria-hidden="true"></span></a></li>
+        <li><a href="https://open.spotify.com/user/0091fzmh0bgbrvugy54sby91o?si=025d2b6fc2014166" target="_blank" rel="noopener noreferrer" aria-label="Spotify da Hate Records (abre em nova aba)"><span class="icone icone--spotify" aria-hidden="true"></span></a></li>
+        <li><a href="https://www.youtube.com/@HateRecords" target="_blank" rel="noopener noreferrer" aria-label="YouTube da Hate Records (abre em nova aba)"><span class="icone icone--youtube" aria-hidden="true"></span></a></li>
+      </ul>
+      <p class="rodape__direitos">© Hate Records. Todos os direitos reservados.</p>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@10.3.1/swiper-bundle.min.js" integrity="sha384-UpSTlZpLDzenAXs6CRRa5gU7uk1xaEJy+7uIz+c0niFDR3yuAlqzV7w0SgZhmEX3" crossorigin="anonymous"></script>
-    <script src="./scripts/loopVideo.js"></script>
-    <script src="./scripts/menuHaburguer.js"></script>
+    <!-- rodape:fim -->
   </body>
 </html>
